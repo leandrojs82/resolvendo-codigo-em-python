@@ -18,12 +18,12 @@
 ## 📘 Estrutura sugerida
 ```
 .
-├─ ex01.py
-├─ ex02.py
-├─ ex03.py
-├─ ex04.py
-├─ ex05.py
-└─ ex06.py
+├─ exercicio01.py
+├─ exercicio02.py
+├─ exercicio03.py
+├─ exercicio04.py
+├─ exercicio5.py
+└─ exercicio06.py
 ```
 
 ---
